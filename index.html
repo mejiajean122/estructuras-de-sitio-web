@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>WebGallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>WebGallery</h1>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Categorías</a>
+    <a href="#">Novedades</a>
+    <a href="#">Acerca de</a>
+  </nav>
+  <button class="btn-primary">Enviar sitio</button>
+</header>
+
+<main class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Descubre los mejores sitios web</h2>
+      <p>Encuentra inspiración y recursos increíbles</p>
+      <input type="text" id="search" placeholder="Buscar sitios...">
+    </div>
+    <div class="hero-image">
+      <img src="https://picsum.photos/800/400" alt="preview">
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <section class="content">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h3>Categorías</h3>
+      <ul id="categories">
+        <li data-cat="todos">Todos</li>
+        <li data-cat="diseño">Diseño</li>
+        <li data-cat="tecnologia">Tecnología</li>
+        <li data-cat="blogs">Blogs</li>
+        <li data-cat="tour">tour</li>
+      </ul>
+    </aside>
+
+    <!-- GRID -->
+    <div class="grid" id="grid">
+      <!-- tarjetas dinámicas -->
+    </div>
+
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
